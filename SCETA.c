@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(void)
 {
-    printf("ABRAR AHMED");
+    printf("MOHAMMED ABRAR AHMED");
     return 0;
 }
